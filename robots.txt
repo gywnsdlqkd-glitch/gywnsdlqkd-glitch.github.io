@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://gywnsdlqkd-glitch.github.io/sitemap.xml
 Sitemap: https://gywnsdlqkd-glitch.github.io/poe2pricecheck-releases/sitemap.xml
